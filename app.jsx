@@ -1,3 +1,3 @@
-const fn = () => {
-  console.log("hello squerl");
-};
+function fn() {
+  console.log("Hello world");
+}
